@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Run Data Graphs</title>
+  <link rel="stylesheet" href="progress.css">
+</head>
+<body>
+  <h1>Runalytics Dashboard</h1>
+  <hr>
+  <nav class="navbar">
+    <a href="runreport.html" class="button1">Run Report</a>   
+    <a href="progress.html" class="button1">Progress</a>
+    </nav>
+ 
+
+  <div id="chartsContainer" style="display: grid; gap: 20px; padding: 20px;">
+    <canvas id="milesChart" height="200"></canvas>
+    <canvas id="heartRateChart" height="200"></canvas>
+    <canvas id="vo2maxChart" height="200"></canvas>
+    <canvas id="paceChart" height="200"></canvas>
+    <canvas id="rpeChart" height="200"></canvas>
+    <canvas id="timeChart" height="200"></canvas>
+    <canvas id="runningEff" height="200"></canvas>
+
+  </div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="firebase.js"></script>
+</body>
+</html>
